@@ -1,0 +1,4 @@
+credit_score,income,loan_amount,status,reason
+720,800000,2500000,Approved,Good profile
+680,600000,3000000,Rejected,High DTI
+750,900000,2000000,Approved,Strong repayment

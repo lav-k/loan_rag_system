@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+chromadb
+streamlit
+pandas
+tiktoken
+rank_bm25
+python-dotenv
+sentence-transformers

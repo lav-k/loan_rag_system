@@ -1,0 +1,3 @@
+Minimum credit score for loan approval is 700.
+Loan amount must not exceed 5 times annual income.
+Debt-to-income ratio must be below 40%.
